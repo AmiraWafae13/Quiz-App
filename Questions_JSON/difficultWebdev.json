@@ -1,0 +1,162 @@
+[
+{
+    "title":"Which HTML5 element is used to group navigation links together?",
+    "answer_1":"<nav>",
+    "answer_2":"<menu>",
+    "answer_3":"<links>",
+    "answer_4":"<section>",
+    "Right-answer":"<nav>"
+},
+{
+    "title":"What is the default position value of a newly created HTML element in CSS?",
+    "answer_1":"absolute",
+    "answer_2":"relative",
+    "answer_3":"static",
+    "answer_4":"inherit",
+    "Right-answer":"static"
+},
+{
+    "title":"Which of the following is NOT a valid JavaScript data type?",
+    "answer_1":"Undefined",
+    "answer_2":"Symbol",
+    "answer_3":"Float",
+    "answer_4":"BigInt",
+    "Right-answer":"Float"
+},
+{
+    "title":"What will be the output of: console.log(typeof NaN);",
+    "answer_1":"number",
+    "answer_2":"NaN",
+    "answer_3":"undefined",
+    "answer_4":"object",
+    "Right-answer":"number"
+},
+{
+    "title":"Which HTTP status code means 'Unauthorized'?",
+    "answer_1":"401",
+    "answer_2":"403",
+    "answer_3":"404",
+    "answer_4":"500",
+    "Right-answer":"401"
+},
+{
+    "title":"Which CSS property creates a new stacking context?",
+    "answer_1":"position: static",
+    "answer_2":"z-index without positioning",
+    "answer_3":"position: relative with z-index",
+    "answer_4":"float: left",
+    "Right-answer":"position: relative with z-index"
+},
+{
+    "title":"Find the error: <img source='image.png' alt='Sample'>",
+    "answer_1":"Missing closing tag",
+    "answer_2":"Incorrect attribute 'source'",
+    "answer_3":"alt must be first",
+    "answer_4":"No error",
+    "Right-answer":"Incorrect attribute 'source'"
+},
+{
+    "title":"Find the error in CSS: div { color = red; }",
+    "answer_1":"Missing colon, should be color: red;",
+    "answer_2":"Missing semicolon after div",
+    "answer_3":"Property name must be in quotes",
+    "answer_4":"No error",
+    "Right-answer":"Missing colon, should be color: red;"
+},
+{
+    "title":"Which method converts a JavaScript object to a JSON string?",
+    "answer_1":"JSON.stringify()",
+    "answer_2":"JSON.parse()",
+    "answer_3":"Object.toJSON()",
+    "answer_4":"JSON.convert()",
+    "Right-answer":"JSON.stringify()"
+},
+{
+    "title":"What is the difference between == and === in JavaScript?",
+    "answer_1":"== checks type, === ignores type",
+    "answer_2":"== compares value only, === compares value and type",
+    "answer_3":"Both are identical",
+    "answer_4":"=== compares only type",
+    "Right-answer":"== compares value only, === compares value and type"
+},
+{
+    "title":"Which HTML tag is invalid inside <table>?",
+    "answer_1":"<tr>",
+    "answer_2":"<td>",
+    "answer_3":"<div>",
+    "answer_4":"<th>",
+    "Right-answer":"<div>"
+},
+{
+    "title":"Which CSS selector targets all <p> elements inside a <div>?",
+    "answer_1":"div + p",
+    "answer_2":"div p",
+    "answer_3":"div > p",
+    "answer_4":"p div",
+    "Right-answer":"div p"
+},
+{
+    "title":"What will this output: console.log([] == false);",
+    "answer_1":"true",
+    "answer_2":"false",
+    "answer_3":"undefined",
+    "answer_4":"Throws error",
+    "Right-answer":"true"
+},
+{
+    "title":"Which attribute must be added to <script> for modern ES6 modules?",
+    "answer_1":"async",
+    "answer_2":"defer",
+    "answer_3":"module",
+    "answer_4":"type=\"module\"",
+    "Right-answer":"type=\"module\""
+},
+{
+    "title":"Find the error: <a href='page.html' target='blank'>Link</a>",
+    "answer_1":"target should be '_blank'",
+    "answer_2":"href must use double quotes",
+    "answer_3":"Missing closing a tag",
+    "answer_4":"No error",
+    "Right-answer":"target should be '_blank'"
+},
+{
+    "title":"What is the effect of overflow:hidden on a container?",
+    "answer_1":"Hides overflowing content",
+    "answer_2":"Adds a scrollbar",
+    "answer_3":"Expands container height",
+    "answer_4":"Prevents child positioning",
+    "Right-answer":"Hides overflowing content"
+},
+{
+    "title":"Which JavaScript method stops event bubbling?",
+    "answer_1":"stopPropagation()",
+    "answer_2":"preventDefault()",
+    "answer_3":"stopBubble()",
+    "answer_4":"haltEvent()",
+    "Right-answer":"stopPropagation()"
+},
+{
+    "title":"What is the output: console.log(0.1 + 0.2 === 0.3);",
+    "answer_1":"true",
+    "answer_2":"false",
+    "answer_3":"0.3",
+    "answer_4":"undefined",
+    "Right-answer":"false"
+},
+{
+    "title":"Which CSS property enables a flex container?",
+    "answer_1":"flex-direction",
+    "answer_2":"display: flex",
+    "answer_3":"justify-content",
+    "answer_4":"align-items",
+    "Right-answer":"display: flex"
+},
+{
+    "title":"What is wrong in this JavaScript code: let x = ;",
+    "answer_1":"Missing variable name",
+    "answer_2":"Missing semicolon",
+    "answer_3":"Missing value after '='",
+    "answer_4":"No error",
+    "Right-answer":"Missing value after '='"
+}
+]

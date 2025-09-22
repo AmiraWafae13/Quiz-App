@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Which of the following is a type of machine learning?",
+    "answer_1": "Supervised Learning",
+    "answer_2": "Reinforcement Learning",
+    "answer_3": "Unsupervised Learning",
+    "answer_4": "All of the above",
+    "RightAnswer": "All of the above"
+  },
+  {
+    "title": "What is the goal of an AI agent?",
+    "answer_1": "To act rationally to achieve a goal",
+    "answer_2": "To store large data",
+    "answer_3": "To speed up hardware",
+    "answer_4": "To replace operating systems",
+    "RightAnswer": "To act rationally to achieve a goal"
+  },
+  {
+    "title": "Which algorithm is commonly used for classification problems?",
+    "answer_1": "K-Means",
+    "answer_2": "Decision Tree",
+    "answer_3": "PageRank",
+    "answer_4": "Dijkstra",
+    "RightAnswer": "Decision Tree"
+  },
+  {
+    "title": "What does NLP stand for in AI?",
+    "answer_1": "Natural Learning Process",
+    "answer_2": "Neural Logic Programming",
+    "answer_3": "Natural Language Processing",
+    "answer_4": "Non Linear Programming",
+    "RightAnswer": "Natural Language Processing"
+  },
+  {
+    "title": "In a neural network, what is a 'weight'?",
+    "answer_1": "The number of neurons in a layer",
+    "answer_2": "A parameter that adjusts the input strength",
+    "answer_3": "The output of the activation function",
+    "answer_4": "The size of the dataset",
+    "RightAnswer": "A parameter that adjusts the input strength"
+  },
+  {
+    "title": "Which of these is an AI search algorithm?",
+    "answer_1": "Breadth-First Search",
+    "answer_2": "Bubble Sort",
+    "answer_3": "Quick Sort",
+    "answer_4": "Merge Sort",
+    "RightAnswer": "Breadth-First Search"
+  },
+  {
+    "title": "What is overfitting in machine learning?",
+    "answer_1": "Model performs poorly on training data",
+    "answer_2": "Model memorizes training data but fails on new data",
+    "answer_3": "Model has too few parameters",
+    "answer_4": "Model stops learning completely",
+    "RightAnswer": "Model memorizes training data but fails on new data"
+  },
+  {
+    "title": "Which activation function outputs values between 0 and 1?",
+    "answer_1": "ReLU",
+    "answer_2": "Sigmoid",
+    "answer_3": "Tanh",
+    "answer_4": "Softmax",
+    "RightAnswer": "Sigmoid"
+  },
+  {
+    "title": "What is the main purpose of a cost function in machine learning?",
+    "answer_1": "To normalize data",
+    "answer_2": "To measure prediction error",
+    "answer_3": "To optimize hardware usage",
+    "answer_4": "To increase dataset size",
+    "RightAnswer": "To measure prediction error"
+  },
+  {
+    "title": "Which of the following is an example of reinforcement learning?",
+    "answer_1": "Training a chatbot with predefined answers",
+    "answer_2": "A robot learning to walk by receiving rewards",
+    "answer_3": "Grouping similar images",
+    "answer_4": "Classifying emails as spam",
+    "RightAnswer": "A robot learning to walk by receiving rewards"
+  }
+]

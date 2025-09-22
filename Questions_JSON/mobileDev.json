@@ -1,0 +1,162 @@
+[
+{
+    "title":"Which language is primarily used for native Android development?",
+    "answer_1":"Java",
+    "answer_2":"Swift",
+    "answer_3":"Kotlin",
+    "answer_4":"Objective-C",
+    "Right-answer":"Kotlin"
+},
+{
+    "title":"Which language is primarily used for native iOS development?",
+    "answer_1":"Swift",
+    "answer_2":"Java",
+    "answer_3":"Dart",
+    "answer_4":"C#",
+    "Right-answer":"Swift"
+},
+{
+    "title":"Which cross-platform framework uses Dart as its programming language?",
+    "answer_1":"React Native",
+    "answer_2":"Flutter",
+    "answer_3":"Ionic",
+    "answer_4":"Xamarin",
+    "Right-answer":"Flutter"
+},
+{
+    "title":"What is the default file extension for an Android application package?",
+    "answer_1":".apk",
+    "answer_2":".app",
+    "answer_3":".ipa",
+    "answer_4":".dex",
+    "Right-answer":".apk"
+},
+{
+    "title":"What does the term 'responsive design' mean in mobile apps?",
+    "answer_1":"The app changes color when tapped",
+    "answer_2":"The UI adapts to different screen sizes",
+    "answer_3":"The app responds to push notifications",
+    "answer_4":"The app updates automatically",
+    "Right-answer":"The UI adapts to different screen sizes"
+},
+{
+    "title":"Which component in Android displays a scrollable list of items?",
+    "answer_1":"RecyclerView",
+    "answer_2":"ViewPager",
+    "answer_3":"LinearLayout",
+    "answer_4":"GridLayout",
+    "Right-answer":"RecyclerView"
+},
+{
+    "title":"What is the package manager used for installing iOS apps on devices?",
+    "answer_1":"Xcode",
+    "answer_2":"CocoaPods",
+    "answer_3":"App Store",
+    "answer_4":"Homebrew",
+    "Right-answer":"App Store"
+},
+{
+    "title":"Which tool is used to debug Android apps?",
+    "answer_1":"Xcode",
+    "answer_2":"Android Studio",
+    "answer_3":"Visual Studio",
+    "answer_4":"Eclipse",
+    "Right-answer":"Android Studio"
+},
+{
+    "title":"Which layout in Android allows positioning elements relative to each other?",
+    "answer_1":"LinearLayout",
+    "answer_2":"FrameLayout",
+    "answer_3":"RelativeLayout",
+    "answer_4":"ConstraintLayout",
+    "Right-answer":"ConstraintLayout"
+},
+{
+    "title":"Which permission is needed to access the camera in Android?",
+    "answer_1":"android.permission.INTERNET",
+    "answer_2":"android.permission.CAMERA",
+    "answer_3":"android.permission.STORAGE",
+    "answer_4":"android.permission.SENSOR",
+    "Right-answer":"android.permission.CAMERA"
+},
+{
+    "title":"Which method is called when an Android activity is first created?",
+    "answer_1":"onStart()",
+    "answer_2":"onCreate()",
+    "answer_3":"onResume()",
+    "answer_4":"onInit()",
+    "Right-answer":"onCreate()"
+},
+{
+    "title":"What is the equivalent of an Activity in iOS?",
+    "answer_1":"Fragment",
+    "answer_2":"Storyboard",
+    "answer_3":"ViewController",
+    "answer_4":"Scene",
+    "Right-answer":"ViewController"
+},
+{
+    "title":"Which database is commonly bundled with Android for local storage?",
+    "answer_1":"SQLite",
+    "answer_2":"MongoDB",
+    "answer_3":"PostgreSQL",
+    "answer_4":"Realm",
+    "Right-answer":"SQLite"
+},
+{
+    "title":"What is the main advantage of using React Native?",
+    "answer_1":"Uses XML for layouts",
+    "answer_2":"Write once and run on iOS and Android",
+    "answer_3":"Supports only Android devices",
+    "answer_4":"Requires no JavaScript",
+    "Right-answer":"Write once and run on iOS and Android"
+},
+{
+    "title":"Which Apple service is required for publishing apps to the App Store?",
+    "answer_1":"Apple Pay",
+    "answer_2":"Apple Developer Program",
+    "answer_3":"Apple ID only",
+    "answer_4":"iCloud",
+    "Right-answer":"Apple Developer Program"
+},
+{
+    "title":"In Flutter, what widget is used to create scrollable content?",
+    "answer_1":"ListView",
+    "answer_2":"ScrollView",
+    "answer_3":"Container",
+    "answer_4":"Stack",
+    "Right-answer":"ListView"
+},
+{
+    "title":"Which Android file defines the app name, permissions, and activities?",
+    "answer_1":"build.gradle",
+    "answer_2":"AndroidManifest.xml",
+    "answer_3":"MainActivity.java",
+    "answer_4":"strings.xml",
+    "Right-answer":"AndroidManifest.xml"
+},
+{
+    "title":"What does 'Hot Reload' mean in Flutter?",
+    "answer_1":"Automatically updates code changes without restarting the app",
+    "answer_2":"Automatically deploys to the App Store",
+    "answer_3":"Reloads device battery",
+    "answer_4":"Clears app cache",
+    "Right-answer":"Automatically updates code changes without restarting the app"
+},
+{
+    "title":"Which design pattern is commonly used to separate UI and logic in mobile apps?",
+    "answer_1":"MVC / MVVM",
+    "answer_2":"FIFO",
+    "answer_3":"REST",
+    "answer_4":"CRUD",
+    "Right-answer":"MVC / MVVM"
+},
+{
+    "title":"Which command is used to create a new React Native project?",
+    "answer_1":"react-native init",
+    "answer_2":"npm start react",
+    "answer_3":"create-react-app",
+    "answer_4":"expo create",
+    "Right-answer":"react-native init"
+}
+]

@@ -1,0 +1,47 @@
+done : 
+
+01 _ create JSON Object for QUestions    "Questions.json"    => done 
+02 _ Start creating HTML   => done
+03 _ Add dummy data => question and responses =>done 
+04 _Create The styling
+  05 _ Create the AJAX Request
+  :function get data from JSON
+10 _ fetch the QUestions from the JSON Object
+11_ Show first question and its answers
+05 _Fetch Number of Questions from JSON Object
+09 _ create countdown span
+12 _ check Answer
+06 _ show Questions count 
+08 _ set the Number for the right and wrong answers 
+12_ replace the old question with new one  
+09_ create a timer 
+15_ if the QUestions finished show the result 
+13_ if the countdown timer End , Mark the question as wrong and show Next Question
+16_ show the correct answer and a another btn "next " after submiting the question :
+btn "next" go to another question 
+06_ Show Question Category 
+In progress :
+
+_open the "Questions.html" link => problem: open the last Category 
+depend on the Category 
+
+
+
+
+
+
+
+ideas :
+
+ _ show the correct answers in a bullets :
+ show the Number of bullets depend on Questions count
+
+
+_ add class on bullet After answering the question
+
+- we can make many JSON Objects and choose Category
+- Add Many Questions and choose only one 10 randomly => done
+- Randomise Answers 
+- try again button create it and function it 
+ 
+

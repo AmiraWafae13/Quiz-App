@@ -1,0 +1,163 @@
+[
+{
+    "title":"Which device is used to connect multiple networks together?",
+    "answer_1":"Switch",
+    "answer_2":"Router",
+    "answer_3":"Hub",
+    "answer_4":"Repeater",
+    "RightAnswer":"Router"
+},
+{
+    "title":"What does IP stand for in networking?",
+    "answer_1":"Internet Protocol",
+    "answer_2":"Internal Process",
+    "answer_3":"Interface Port",
+    "answer_4":"Integrated Path",
+    "RightAnswer":"Internet Protocol"
+},
+{
+    "title":"Which protocol is used to securely browse websites?",
+    "answer_1":"HTTP",
+    "answer_2":"HTTPS",
+    "answer_3":"FTP",
+    "answer_4":"SMTP",
+    "RightAnswer":"HTTPS"
+},
+{
+    "title":"What is the default port for HTTPS?",
+    "answer_1":"21",
+    "answer_2":"80",
+    "answer_3":"443",
+    "answer_4":"22",
+    "RightAnswer":"443"
+},
+{
+    "title":"Which layer of the OSI model is responsible for routing?",
+    "answer_1":"Transport",
+    "answer_2":"Network",
+    "answer_3":"Session",
+    "answer_4":"Data Link",
+    "RightAnswer":"Network"
+},
+{
+    "title":"Which command is used to check network connectivity in a terminal?",
+    "answer_1":"ping",
+    "answer_2":"ipconfig",
+    "answer_3":"netstat",
+    "answer_4":"traceroute",
+    "RightAnswer":"ping"
+},
+{
+    "title":"What is the IPv4 address size?",
+    "answer_1":"32 bits",
+    "answer_2":"64 bits",
+    "answer_3":"128 bits",
+    "answer_4":"16 bits",
+    "RightAnswer":"32 bits"
+},
+{
+    "title":"Which protocol is used to send emails?",
+    "answer_1":"POP3",
+    "answer_2":"SMTP",
+    "answer_3":"IMAP",
+    "answer_4":"FTP",
+    "RightAnswer":"SMTP"
+},
+{
+    "title":"Which network topology connects every node to a central hub?",
+    "answer_1":"Ring",
+    "answer_2":"Star",
+    "answer_3":"Mesh",
+    "answer_4":"Bus",
+    "RightAnswer":"Star"
+},
+{
+    "title":"Find the error: The subnet mask for a Class C network is 255.0.0.0",
+    "answer_1":"Wrong mask, should be 255.255.255.0",
+    "answer_2":"Needs CIDR notation",
+    "answer_3":"Subnet mask must be 128-bit",
+    "answer_4":"No error",
+    "RightAnswer":"Wrong mask, should be 255.255.255.0"
+},
+{
+    "title":"What does DNS do?",
+    "answer_1":"Assigns IP addresses",
+    "answer_2":"Converts domain names to IP addresses",
+    "answer_3":"Manages MAC addresses",
+    "answer_4":"Monitors network speed",
+    "RightAnswer":"Converts domain names to IP addresses"
+},
+{
+    "title":"Which protocol is connection-oriented?",
+    "answer_1":"UDP",
+    "answer_2":"TCP",
+    "answer_3":"ICMP",
+    "answer_4":"ARP",
+    "RightAnswer":"TCP"
+},
+{
+    "title":"Which device operates at Layer 2 of the OSI model?",
+    "answer_1":"Router",
+    "answer_2":"Switch",
+    "answer_3":"Gateway",
+    "answer_4":"Firewall",
+    "RightAnswer":"Switch"
+},
+{
+    "title":"Which command displays a computer’s IP configuration?",
+    "answer_1":"ping",
+    "answer_2":"ipconfig/ifconfig",
+    "answer_3":"route",
+    "answer_4":"whoami",
+    "RightAnswer":"ipconfig/ifconfig"
+},
+{
+    "title":"What is the maximum length of a standard Ethernet cable (Cat5/6)?",
+    "answer_1":"50 meters",
+    "answer_2":"100 meters",
+    "answer_3":"150 meters",
+    "answer_4":"200 meters",
+    "RightAnswer":"100 meters"
+},
+{
+    "title":"Which protocol is used for file transfers?",
+    "answer_1":"SMTP",
+    "answer_2":"FTP",
+    "answer_3":"POP3",
+    "answer_4":"IMAP",
+    "RightAnswer":"FTP"
+},
+{
+    "title":"What is a MAC address used for?",
+    "answer_1":"Identify network interfaces at hardware level",
+    "answer_2":"Provide internet speed",
+    "answer_3":"Encrypt packets",
+    "answer_4":"Resolve DNS",
+    "RightAnswer":"Identify network interfaces at hardware level"
+},
+{
+    "title":"Which protocol is used to automatically assign IP addresses?",
+    "answer_1":"DNS",
+    "answer_2":"DHCP",
+    "answer_3":"NTP",
+    "answer_4":"ARP",
+    "RightAnswer":"DHCP"
+},
+{
+    "title":"Which of the following is NOT a private IP range?",
+    "answer_1":"192.168.x.x",
+    "answer_2":"10.x.x.x",
+    "answer_3":"172.16.x.x",
+    "answer_4":"8.8.x.x",
+    "RightAnswer":"8.8.x.x"
+},
+{
+    "title":"Which attack floods a network with unnecessary traffic?",
+    "answer_1":"Phishing",
+    "answer_2":"DoS",
+    "answer_3":"MITM",
+    "answer_4":"Spoofing",
+    "RightAnswer":"DoS"
+}
+]
+

@@ -4,6 +4,10 @@ let correctAnswers = 0;
 let currentIndex = 1;
 let countDownInterval ;
 
+
+//Parametre 
+
+
 const currentIndexSpan = document.getElementById("currentIndex");
 const questionArea = document.getElementById("question_area");
 const answersArea = document.getElementById("answers-area");

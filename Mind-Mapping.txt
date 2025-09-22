@@ -20,10 +20,12 @@ done :
 16_ show the correct answer and a another btn "next " after submiting the question :
 btn "next" go to another question 
 06_ Show Question Category 
-In progress :
 
 _open the "Questions.html" link => problem: open the last Category 
-depend on the Category 
+depend on the Category
+In progress :
+
+ 
 
 
 
@@ -43,5 +45,8 @@ _ add class on bullet After answering the question
 - Add Many Questions and choose only one 10 randomly => done
 - Randomise Answers 
 - try again button create it and function it 
+- add a parametre "timer" :
+a boolean variable : timer : false by default and the user can take on or off so the function "createCountDown " work if this variable is true;
+
  
 

@@ -38,6 +38,16 @@ function getDataFromJSON(timerSetting) {
 
     if(link){
     request.open("GET", link, true);
+    request.onload = function(){
+        if(request.status=== 200){
+            const questions = JSON.parse(request.responseText);
+            console.log(questions);
+
+        }else{
+            console.error('error loading JSON');
+        }
+        
+    }
     request.send();
 
     request.onreadystatechange = function () {

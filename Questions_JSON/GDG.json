@@ -1,0 +1,124 @@
+[
+{
+    "title": "What does GDG stand for?",
+    "answer_1": "Global Design Group",
+    "answer_2": "Google Developer Group",
+    "answer_3": "General Development Guild",
+    "answer_4": "Google Data Gathering",
+    "RightAnswer": "Google Developer Group"
+},
+{
+    "title": "Where is GDG USTO MB based?",
+    "answer_1": "University of Oran 1",
+    "answer_2": "University of Oran 2 (USTO MB)",
+    "answer_3": "Algiers University",
+    "answer_4": "Constantine University",
+    "RightAnswer": "University of Oran 2 (USTO MB)"
+},
+{
+    "title": "Who supports and recognizes GDG chapters officially?",
+    "answer_1": "Google Developers",
+    "answer_2": "Google Chrome Team",
+    "answer_3": "Google Cloud Only",
+    "answer_4": "Android Developers Team",
+    "RightAnswer": "Google Developers"
+},
+{
+    "title": "What is the main goal of GDG USTO MB?",
+    "answer_1": "Organize parties for students",
+    "answer_2": "Help developers learn and grow together",
+    "answer_3": "Sell Google products",
+    "answer_4": "Promote only Android apps",
+    "RightAnswer": "Help developers learn and grow together"
+},
+{
+    "title": "Which of these is a common event organized by GDGs?",
+    "answer_1": "DevFest",
+    "answer_2": "Hacktoberfest",
+    "answer_3": "TechWeek",
+    "answer_4": "GitHub Live",
+    "RightAnswer": "DevFest"
+},
+{
+    "title": "Which technologies are often discussed in GDG events?",
+    "answer_1": "Web, Android, AI, Cloud",
+    "answer_2": "Only Web",
+    "answer_3": "Only Android",
+    "answer_4": "None of them",
+    "RightAnswer": "Web, Android, AI, Cloud"
+},
+{
+    "title": "What does the 'MB' in GDG USTO MB stand for?",
+    "answer_1": "Main Base",
+    "answer_2": "Master Builders",
+    "answer_3": "Mobile Branch",
+    "answer_4": "Mohamed Boudiaf",
+    "RightAnswer": "Mohamed Boudiaf"
+},
+{
+    "title": "Which one of those are not a GDG departement?",
+    "answer_1": "humaines Ressources",
+    "answer_2": "developement departement",
+    "answer_3": "Mathematiques departement",
+    "answer_4": "Design departement",
+    "RightAnswer": ""
+},
+{
+    "title": "Who can join GDG USTO MB?",
+    "answer_1": "Only computer science students",
+    "answer_2": "Anyone passionate about technology",
+    "answer_3": "Only developers with experience",
+    "answer_4": "Only Google employees",
+    "RightAnswer": "Anyone passionate about technology"
+},
+{
+    "title": "What kind of activities does GDG USTO MB organize?",
+    "answer_1": "Workshops, talks, hackathons,tech session",
+    "answer_2": "Sports tournaments",
+    "answer_3": "Cooking sessions",
+    "answer_4": "Music concerts",
+    "RightAnswer": "Workshops, talks, hackathons"
+},
+
+{
+    "title": "Which of the following is NOT a GDG initiative?",
+    "answer_1": "Google I/O Extended",
+    "answer_2": "Women Techmakers",
+    "answer_3": "GDG Startup Weekend",
+    "answer_4": "Apple Developer Summit",
+    "RightAnswer": "Apple Developer Summit"
+},
+{
+    "title": "What is the spirit of GDG USTO MB?",
+    "answer_1": "discover , Connect and Grow",
+    "answer_2": "Work, Code, Repeat",
+    "answer_3": "Study, Sleep, Repeat",
+    "answer_4": "Win, Compete, Lead",
+    "RightAnswer": "Learn, Share, Grow"
+},
+{
+    "title": "Which platform does GDG often use for sharing updates?",
+    "answer_1": "LinkedIn",
+    "answer_2": "Facebook",
+    "answer_3": "Instagram",
+    "answer_4": "All of the above",
+    "RightAnswer": "All of the above"
+},
+{
+    "title": "What can members gain by joining GDG USTO MB?",
+    "answer_1": "Free Google merchandise only",
+    "answer_2": "Learning, networking, experience",
+    "answer_3": "University credits",
+    "answer_4": "Paid internships from Google automatically",
+    "RightAnswer": "Learning, networking, experience"
+},
+{
+    "title": "What is the name of today Event?",
+    "answer_1": "Welcome Day",
+    "answer_2": "Open Day",
+    "answer_3": "Welcome toStudent Life(Next Gen)",
+    "answer_4": "Orduino",
+    "RightAnswer": "Welcome toStudent Life(Next Gen)"
+}
+
+]

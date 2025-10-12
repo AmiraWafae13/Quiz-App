@@ -7,15 +7,40 @@
     <title>quiz App</title>
 </head>
 <body>
+    <header>
+        <nav>
+         <a href="#" class="setting-icon"    aria-expanded="false">
+            <img src="assets/settings_24dp_1E1E1C_FILL0_wght400_GRAD0_opsz24.svg" alt="settings">
+        </a>
+        </nav>
+
+        <nav class="setting-menu" >
+            <div class="switch-container">
+                <span class="switch-label">Dark Mode</span>
+                <input type="checkbox" id="dark-switch">
+                <label for="dark-switch" class="switch"></label>
+            </div>
+            <div class="switch-container">
+                <span class="switch-label">timer</span>
+                <input type="checkbox" id="timer-switch">
+                <label for="timer-switch" class="switch"></label>
+            </div>
+        </nav>
+    </header>
     <div class="container">
         <section class="main-section">
-            <img id="logo-gdg" src="assets/gdg_logo2.png" alt="gdg_logo2">
-            <h3 >Welcome To GDG</h3>
-            <h2>Quiz <br>Games</h2>
-            <a class="Start-btn" type="submit" href="Field.html">Start Quiz</a>
+            <img id="welcomeDay-gdg" src="assets/6005774614380268484-removebg-preview (1).png" alt="gdg_logo2">
+            <p>Let's discover GDG with <br>
+                 a </p>
+            <h3>Quiz <br> Games</h3>
+            <a class="techQuiz-btn" type="submit" href="Field.html">Tech Quiz</a>
+            <button class="GDGQuiz-btn" type="submit" onclick="GDGQuiz()" >GDG Quiz</button>
             <q>Enjoy and learn </q>
 
         </section>
     </div>
+
 </body>
+<script src="setting.js"></script>
+<script src="GDGQuiz.js"></script>
 </html>

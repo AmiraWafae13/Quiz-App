@@ -23,16 +23,11 @@ btn "next" go to another question
 
 _open the "Questions.html" link => problem: open the last Category 
 depend on the Category
+
+
 In progress :
 
  
-
-
-
-
-
-
-
 ideas :
 
  _ show the correct answers in a bullets :

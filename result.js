@@ -5,7 +5,7 @@ showResult();
 
 function showResult(){
     let correctAnswers = localStorage.getItem("correctAnswer");
-    let result_area = document.getElementById("result_area");
+    // let result_area = document.getElementById("result_area");
     const observation = document.getElementById("Observation");
     console.log(observation);
 

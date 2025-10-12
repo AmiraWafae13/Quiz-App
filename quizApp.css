@@ -3,6 +3,102 @@
     padding: 0;
     box-sizing: border-box;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* CSS HEX */
+--saffron: #f5be21;
+--cinnabar: #e6473a;
+--cornflower-blue: #4585f0;
+--cod-gray: #181616;
+--gray-nurse: #f1f3f1;
+--chateau-green: #35a754;
+--matrix: #b76355;
+--bermuda-gray: #6f83a4;
+--fruit-salad: #569867;
+
+
+
+}
+
+.dark-mode {
+  --bg-color: black;
+  --primary-color: whitesmoke;
+  
+}
+header{
+    background-color: #fff;
+}
+.setting-icon img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+
+}
+
+.switch-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;          /* space between text and switch */
+    padding: 8px;
+}
+
+.setting-menu.show {
+  display: flex;
+}
+.setting-menu{
+  display: none;
+  flex-direction: column;
+  padding: 10px;
+  background: #FBF9F0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  position: absolute;
+  top: 40px;   /* adjust to match header height */
+  left: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+
+.switch-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;        /* adjust for your theme */
+    user-select: none;  /* prevent text selection when toggling */
+}
+
+.switch {
+    width: 60px;
+    height: 30px;
+    background: #b0b0b0;
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+}
+
+.switch::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    background: #fff;
+    border-radius: 50%;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.setting-menu input {
+    display: none;
+}
+
+input:checked + .switch {
+    background: linear-gradient(135deg, #4f7bbe, #355a9e);
+}
+
+input:checked + .switch::before {
+    transform: translateX(30px);
+    background: #f5f5f5;
 }
 
 .container{
@@ -10,62 +106,68 @@
     justify-content: center;/* center Horizontal*/
     align-items: center;/*center vertical */
     height: 100vh;/* take full viewport*/
-    background: #FBF9F0;
+    background:white;
 }
 .main-section{
-    padding: 3rem 3.5rem;
-    background-color: whitesmoke;
-    border-radius: 0.5rem ;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 3.5em 8rem;
+    margin: 1rem;
+    /* background-color:  */
+    background: linear-gradient(45deg,#ffffff,#ebebeb);
+    border-radius: 0.8rem ;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15) ,0 4px 8px rgba(0,0,0,0.1);
     text-align: center;
+    border: 2px solid #ededed;
+    color: #515047;
+    /* transform: scale(1.02); */
+
 }
 
 .main-section h3{
-    padding: 1rem;
+    padding: 0.8rem 0;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    color: #43484B;
-
-
+    color: var(--cornflower-blue);
+    font-size: 1.5rem;
 }
-.main-section h2{
-    /* padding-top: 0.5rem; */
-    padding-bottom: 2rem;
-    color: #1E1E1E;
+.main-section p{
+    padding-top: 0.8rem ;
+    color:var(--cod-gray);
+    size: 30px;
+    font-weight: 400;
     align-items: center;
     justify-self: center;
-    font-size: 2em;
 }
 .field-name{
-    padding-top:2px ;
-    font-size: 1.2rem;
+    padding-top:2px 0;
+    font-size: 1.4rem;
     color: #547EBF;
     /* padding:0.5rem; */
 }
-#logo-gdg{
-    size: 25%;
+#welcomeDay-gdg{
+    width: 400px;
     /* padding-bottom: 2rem; */
 }
+
 #countdown{
     color: red;
     font-weight: bold;
-    font-size: 1.2em;
+    font-size: 1.4em;
 }
 .main-section #question_area .answers .answer input[type="radio"]:checked +label{
     font-weight:500;
-    /* color:#547EBF; */
 }
 .main-section .answers .answer label{
     cursor: pointer;
+    font-size: 1.1rem;
 
 }
-.Start-btn,.submit_btn ,.Next-btn{
+.techQuiz-btn,.GDGQuiz-btn,.submit_btn ,.Next-btn{
     text-decoration: none;
     margin: 1rem;
     /* margin-top: 2rem; */
     background-color:#547EBF ;
     color: white;
     font-size: 1.5rem;
-    padding: 0.1rem;
+    padding: 0.2rem;
     border: none;
     border-radius: 15%;
 
@@ -75,7 +177,7 @@ q{
     display: block;
     margin: 1rem;
     position: relative;
-    /* top: 4rem; */
+    /* top: 3rem; */
     bottom: 1rem;
     padding-bottom: 1rem;
 }
@@ -97,10 +199,11 @@ q{
     text-align: center;
 
 }
+
 .answers{
     padding-top: 1rem;
     display: grid;
-    grid-template-rows: 2.5rem 2.5rem 2.5rem 2.5rem;
+    grid-template-rows: 5rem 2.5rem 2.5rem 2.5rem;
     background-color: whitesmoke;
     border-radius: 0.5rem ;
     
@@ -114,12 +217,9 @@ q{
 
 }
 #TheRightAnswer{
-    font-size: 1rem;
+    font-size: 1.2rem;
     color: green;
 }
-/* #verifieAnswer{
-    
-} */
 
 
 /* result section */
